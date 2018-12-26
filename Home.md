@@ -11,3 +11,12 @@ EasyStartup is a portable mobile application of recruitment search engine, which
 Base on different types of recruitment websites created over years, more and more people realized the great value of information interaction. After finding out some shortcomings from those predecessors, Easy Startup is now created. It is developed as a mobile application, by using Android Studio and FireBase. In this mobile application, investors’ option was increased, which is the third type of users, helps to expand the information and also meet investors’ need. This application also mainly aim at startup companies, which are not well known so far, it gathers these startup companies for job-seekers to apply easily, and help to expand the reputation of the companies, also give investors chances to do angel investing.
 # CALENDAR
 [Calendar](https://drive.google.com/open?id=13a0y1pVmKds1jhgzD-j9L-7vW1tyD-1H)
+# USER MANUAL
+[User Manual](https://drive.google.com/open?id=1Ojv7A-D7K9iUgqqVxEGFoQ3BIgQ75Hnu)
+# PRODUCT BACKLOG
+[Product Backlog](https://drive.google.com/open?id=1ZOO34YNFthBQadnU-xJH3yPg6oDDz0zG)
+# SPRINT
+[Sprint 1 / 2 / 3](https://docs.google.com/spreadsheets/d/1ncCCxoIdAOb_w6zXrj3PIFYNR_RkOHq429gdPzemZow/edit#gid=0)
+# TOOLS
+* Firebase 
+* Android Studio
