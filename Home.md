@@ -19,6 +19,6 @@ Base on different types of recruitment websites created over years, more and mor
 [Sprint 1 / 2 / 3](https://docs.google.com/spreadsheets/d/1ncCCxoIdAOb_w6zXrj3PIFYNR_RkOHq429gdPzemZow/edit#gid=0)
 ## Communications
 In-class Meetings, Slack
-# TOOLS
+## TOOLS
 * Firebase 
 * Android Studio
