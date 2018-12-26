@@ -1,22 +1,24 @@
 # EASY STARTUP
-# TEAM
+## TEAM
 * Bairen Zhu, Product Owner  bz90924n@pace.edu
 * Shan Zhao, Scrum Master sz18176n@pace.edu
 * Daoyuan Mu, Development Team  dm50165n@pace.edu
 * Jingxiang Ji, Development Team jj74068n@pace.edu
 * Jaimin Jayeshbhai Shah, Development Team js09520n@pace.edu
-# APP DESCRIPTION
+## APP DESCRIPTION
 EasyStartup is a portable mobile application of recruitment search engine, which can be used by three different kinds of crowds: startup companies, angel investors, and job-seekers. This application provided a platform to deliver each crowd’s demand by information interaction. It democratizes the investment process, helps startups with their challenges in fundraising and talent, and give a chance for job-seekers who looking for a job at startups.
-# IDEA PROPOSAL
+## IDEA PROPOSAL
 Base on different types of recruitment websites created over years, more and more people realized the great value of information interaction. After finding out some shortcomings from those predecessors, Easy Startup is now created. It is developed as a mobile application, by using Android Studio and FireBase. In this mobile application, investors’ option was increased, which is the third type of users, helps to expand the information and also meet investors’ need. This application also mainly aim at startup companies, which are not well known so far, it gathers these startup companies for job-seekers to apply easily, and help to expand the reputation of the companies, also give investors chances to do angel investing.
-# CALENDAR
+## CALENDAR
 [Calendar](https://drive.google.com/open?id=13a0y1pVmKds1jhgzD-j9L-7vW1tyD-1H)
-# USER MANUAL
+## USER MANUAL
 [User Manual](https://drive.google.com/open?id=1Ojv7A-D7K9iUgqqVxEGFoQ3BIgQ75Hnu)
-# PRODUCT BACKLOG
+## PRODUCT BACKLOG
 [Product Backlog](https://drive.google.com/open?id=1ZOO34YNFthBQadnU-xJH3yPg6oDDz0zG)
-# SPRINT
+## SPRINT
 [Sprint 1 / 2 / 3](https://docs.google.com/spreadsheets/d/1ncCCxoIdAOb_w6zXrj3PIFYNR_RkOHq429gdPzemZow/edit#gid=0)
+## Communications
+In-class Meetings, Slack
 # TOOLS
 * Firebase 
 * Android Studio
