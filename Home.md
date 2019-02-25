@@ -16,7 +16,7 @@ Base on different types of recruitment websites created over years, more and mor
 ## PRODUCT BACKLOG
 [Product Backlog](https://drive.google.com/open?id=1ZOO34YNFthBQadnU-xJH3yPg6oDDz0zG)
 ## SPRINT
-[Sprint 1 / 2 / 3](https://docs.google.com/spreadsheets/d/1ncCCxoIdAOb_w6zXrj3PIFYNR_RkOHq429gdPzemZow/edit#gid=0)
+
 ## Communications
 In-class Meetings, Slack
 ## TOOLS
