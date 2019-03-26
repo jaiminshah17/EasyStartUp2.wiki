@@ -16,7 +16,8 @@ Base on different types of recruitment websites created over years, more and mor
 ## PRODUCT BACKLOG
 [Product Backlog](https://drive.google.com/open?id=1ZOO34YNFthBQadnU-xJH3yPg6oDDz0zG)
 ## SPRINT 
-
+* [Sprint I](https://docs.google.com/presentation/d/1ZlxvQ2-qnXdteiehJIgMclyFUSpPcreIGtUpI3pEoqY/edit?usp=sharing)
+* [Sprint II](https://docs.google.com/presentation/d/1BfEuAPRecn9UPPKdXmtXbbr3BIJWbUk5gSgxQZY9vW0/edit?usp=sharing)
 ## BURN DOWN CHART
 https://docs.google.com/spreadsheets/d/1Z8D8Az8ApFO4yhvIqMRfwiGxIOcjdjfu0iO7bjYdJQM/edit?usp=sharing
 ## COMMUNICATIONS
