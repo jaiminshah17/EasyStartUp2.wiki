@@ -19,7 +19,7 @@ Base on different types of recruitment websites created over years, more and mor
 
 ## BURN DOWN CHART
 https://docs.google.com/spreadsheets/d/1Z8D8Az8ApFO4yhvIqMRfwiGxIOcjdjfu0iO7bjYdJQM/edit?usp=sharing
-## Communications
+## COMMUNICATIONS
 In-class Meetings, Slack
 ## TOOLS
 * Firebase 
