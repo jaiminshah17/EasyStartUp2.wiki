@@ -19,9 +19,9 @@ Base on different types of recruitment websites created over years, more and mor
 ## Sprint I
 Provide open and transparent users’ information by connecting to Firebase
 We break it to three tasks:
-(1)Set up profile page both on front-end and back-end desk.
-(2)Build realtime-database for saving and retrieve datas.
-(3)Manage the UI of list page
+1. 1. Set up profile page both on front-end and back-end desk.
+2. 1. Build realtime-database for saving and retrieve datas.
+3. 1. Manage the UI of list page.
 * [Sprint I Presentation](https://docs.google.com/presentation/d/1ZlxvQ2-qnXdteiehJIgMclyFUSpPcreIGtUpI3pEoqY/edit?usp=sharing)
 * [Sprint II](https://docs.google.com/presentation/d/1BfEuAPRecn9UPPKdXmtXbbr3BIJWbUk5gSgxQZY9vW0/edit?usp=sharing)
 ## BURN DOWN CHART
