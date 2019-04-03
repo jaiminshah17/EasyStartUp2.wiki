@@ -16,14 +16,14 @@ Base on different types of recruitment websites created over years, more and mor
 ## PRODUCT BACKLOG
 [Product Backlog](https://drive.google.com/open?id=1ZOO34YNFthBQadnU-xJH3yPg6oDDz0zG)
 ## SPRINT 
-## Sprint I
+### Sprint I
 Provide open and transparent users’ information by connecting to Firebase
 We break it to three tasks:
 1. Set up profile page both on front-end and back-end desk.
 2. Build realtime-database for saving and retrieve datas.
 3. Manage the UI of list page.
 * [Sprint I Presentation](https://docs.google.com/presentation/d/1ZlxvQ2-qnXdteiehJIgMclyFUSpPcreIGtUpI3pEoqY/edit?usp=sharing)
-
+### Sprint II
 Build scrolling list page of companies’ brief information and finish the page for company
 To complete it, we need to:
 1. Set up Enterprise page both on front-end and back-end desk. (2 points)
