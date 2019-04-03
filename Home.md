@@ -23,7 +23,14 @@ We break it to three tasks:
 2. Build realtime-database for saving and retrieve datas.
 3. Manage the UI of list page.
 * [Sprint I Presentation](https://docs.google.com/presentation/d/1ZlxvQ2-qnXdteiehJIgMclyFUSpPcreIGtUpI3pEoqY/edit?usp=sharing)
-* [Sprint II](https://docs.google.com/presentation/d/1BfEuAPRecn9UPPKdXmtXbbr3BIJWbUk5gSgxQZY9vW0/edit?usp=sharing)
+
+Build scrolling list page of companies’ brief information and finish the page for company
+To complete it, we need to:
+1. Set up Enterprise page both on front-end and back-end desk. (2 points)
+2. Build realtime-database for saving and retrieve datas. (2 points)   
+3. Manage the UI of list_model page. (1 points)
+4. Add bottom navigation. (2 points)
+* [Sprint II Presentation](https://docs.google.com/presentation/d/1BfEuAPRecn9UPPKdXmtXbbr3BIJWbUk5gSgxQZY9vW0/edit?usp=sharing)
 ## BURN DOWN CHART
 https://docs.google.com/spreadsheets/d/1Z8D8Az8ApFO4yhvIqMRfwiGxIOcjdjfu0iO7bjYdJQM/edit?usp=sharing
 ## COMMUNICATIONS
