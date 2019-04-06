@@ -7,6 +7,7 @@
 * Jaimin Jayeshbhai Shah, Development Team js09520n@pace.edu
 ## APP DESCRIPTION
 EasyStartup is a portable mobile application of recruitment search engine, which can be used by three different kinds of crowds: startup companies, angel investors, and job-seekers. This application provided a platform to deliver each crowd’s demand by information interaction. It democratizes the investment process, helps startups with their challenges in fundraising and talent, and give a chance for job-seekers who looking for a job at startups.
+[[https://github.com/jaiminshah17/EasyStartUp2/blob/master/app/src/main/res/drawable/Screen%20Shot%202019-04-06%20at%202.32.12%20AM.png|alt=octocat]]
 ## IDEA PROPOSAL
 Base on different types of recruitment websites created over years, more and more people realized the great value of information interaction. After finding out some shortcomings from those predecessors, Easy Startup is now created. It is developed as a mobile application, by using Android Studio and FireBase. In this mobile application, investors’ option was increased, which is the third type of users, helps to expand the information and also meet investors’ need. This application also mainly aim at startup companies, which are not well known so far, it gathers these startup companies for job-seekers to apply easily, and help to expand the reputation of the companies, also give investors chances to do angel investing.
 ## CALENDAR
@@ -32,7 +33,6 @@ To complete it, we need to:
 4. Add bottom navigation. (2 points)
 * [Sprint II Presentation](https://docs.google.com/presentation/d/1BfEuAPRecn9UPPKdXmtXbbr3BIJWbUk5gSgxQZY9vW0/edit?usp=sharing)
 ## APP DEMO 
-
 [Video](https://www.youtube.com/watch?v=QQNWBmkWcIE)
 ## BURN DOWN CHART
 https://docs.google.com/spreadsheets/d/1Z8D8Az8ApFO4yhvIqMRfwiGxIOcjdjfu0iO7bjYdJQM/edit?usp=sharing
