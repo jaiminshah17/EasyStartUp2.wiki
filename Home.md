@@ -15,6 +15,8 @@ Base on different types of recruitment websites created over the years, more and
 [Calendar](https://drive.google.com/open?id=13a0y1pVmKds1jhgzD-j9L-7vW1tyD-1H)
 ## USER MANUAL
 [User Manual](https://drive.google.com/open?id=1Ojv7A-D7K9iUgqqVxEGFoQ3BIgQ75Hnu)
+## APP DEMO 
+[Video](https://www.youtube.com/watch?v=QQNWBmkWcIE)
 ## SPRINT 
 ### Sprint I
 Provide open and transparent users’ information by connecting to Firebase
@@ -37,8 +39,6 @@ To complete it, we need to:
 [Burndown](https://docs.google.com/spreadsheets/d/1Z8D8Az8ApFO4yhvIqMRfwiGxIOcjdjfu0iO7bjYdJQM/edit?usp=sharing)
 ## TEST CASES
 [Test cases](https://docs.google.com/spreadsheets/d/1xDszmDh5BVQo3Uo7OLdAqMl-NjDq1_X-BuuiXmN7kH0/edit#gid=669348045)
-## APP DEMO 
-[Video](https://www.youtube.com/watch?v=QQNWBmkWcIE)
 ## COMMUNICATIONS
 In-class Meetings, Slack
 ## TOOLS
