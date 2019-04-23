@@ -1,6 +1,6 @@
 # EASY STARTUP
 ## TEAM
-![](https://drive.google.com/open?id=1ks0viZ3Rkp_NrsvpOBcbkmyucQ7QChTy)
+[[https://github.com/jaiminshah17/EasyStartUp2/blob/master/app/src/main/res/drawable/home.png|alt=octocat]]
 * Bairen Zhu, Product Owner  bz90924n@pace.edu
 * Shan Zhao, Scrum Master sz18176n@pace.edu
 * Daoyuan Mu, Development Team  dm50165n@pace.edu
