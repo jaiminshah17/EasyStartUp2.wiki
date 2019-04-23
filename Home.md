@@ -33,10 +33,10 @@ To complete it, we need to:
 3. Manage the UI of list_model page. (1 points)
 4. Add bottom navigation. (2 points)
 * [Sprint II Presentation](https://docs.google.com/presentation/d/1BfEuAPRecn9UPPKdXmtXbbr3BIJWbUk5gSgxQZY9vW0/edit?usp=sharing)
+## BURN DOWN CHART
+[Burndown](https://docs.google.com/spreadsheets/d/1Z8D8Az8ApFO4yhvIqMRfwiGxIOcjdjfu0iO7bjYdJQM/edit?usp=sharing)
 ## APP DEMO 
 [Video](https://www.youtube.com/watch?v=QQNWBmkWcIE)
-## BURN DOWN CHART
-https://docs.google.com/spreadsheets/d/1Z8D8Az8ApFO4yhvIqMRfwiGxIOcjdjfu0iO7bjYdJQM/edit?usp=sharing
 ## COMMUNICATIONS
 In-class Meetings, Slack
 ## TOOLS
