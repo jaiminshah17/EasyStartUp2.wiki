@@ -1,6 +1,6 @@
 # EASY STARTUP
 ## TEAM
-[[/images/Bairen Zhu.jpeg|ALT TEXT]]
+[[/images/Bairen Zhu.jpeg|alt=octocat]]
 * Bairen Zhu, Product Owner  bz90924n@pace.edu
 * Shan Zhao, Scrum Master sz18176n@pace.edu
 * Daoyuan Mu, Development Team  dm50165n@pace.edu
