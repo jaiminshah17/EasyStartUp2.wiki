@@ -35,6 +35,8 @@ To complete it, we need to:
 [Product Backlog](https://drive.google.com/open?id=1ZOO34YNFthBQadnU-xJH3yPg6oDDz0zG)
 ## BURN DOWN CHART
 [Burndown](https://docs.google.com/spreadsheets/d/1Z8D8Az8ApFO4yhvIqMRfwiGxIOcjdjfu0iO7bjYdJQM/edit?usp=sharing)
+## TEST CASES
+[Test cases](https://docs.google.com/spreadsheets/d/1xDszmDh5BVQo3Uo7OLdAqMl-NjDq1_X-BuuiXmN7kH0/edit#gid=669348045)
 ## APP DEMO 
 [Video](https://www.youtube.com/watch?v=QQNWBmkWcIE)
 ## COMMUNICATIONS
