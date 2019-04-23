@@ -33,6 +33,8 @@ To complete it, we need to:
 3. Manage the UI of list_model page. (1 point)
 4. Add bottom navigation. (2 points)
 * [Sprint II Presentation](https://docs.google.com/presentation/d/1BfEuAPRecn9UPPKdXmtXbbr3BIJWbUk5gSgxQZY9vW0/edit?usp=sharing)
+### Sprint III
+Update the most relevant data and finish the investor function.
 ## PRODUCT BACKLOG
 [Product Backlog](https://drive.google.com/open?id=1ZOO34YNFthBQadnU-xJH3yPg6oDDz0zG)
 ## BURN DOWN CHART
