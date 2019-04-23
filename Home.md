@@ -11,8 +11,8 @@ EasyStartup is a portable mobile application of recruitment search engine, which
 [[https://github.com/jaiminshah17/EasyStartUp2/blob/master/app/src/main/res/drawable/home.png|alt=octocat]]
 ## IDEA PROPOSAL
 Base on different types of recruitment websites created over the years, more and more people realized the great value of information interaction. After finding out some shortcomings from those predecessors, Easy Startup is now created. It is developed as a mobile application, by using Android Studio and FireBase. In this mobile application, investors’ option was increased, which is the third type of users, helps to expand the information and also meet investors’ need. This application also mainly aimed at startup companies, which are not well known so far, it gathers these startup companies for job-seekers to apply easily, and help to expand the reputation of the companies, also give investors chances to do angel investing.
-## CALENDAR
-[Calendar](https://drive.google.com/open?id=13a0y1pVmKds1jhgzD-j9L-7vW1tyD-1H)
+## TECH PAPER
+[Tech Paper](https://docs.google.com/document/d/1KftruUU0P60pk_xLiFmE7hlDul6WApQXRIB2rCDxZjs/edit)
 ## USER MANUAL
 [User Manual](https://drive.google.com/open?id=1Ojv7A-D7K9iUgqqVxEGFoQ3BIgQ75Hnu)
 ## APP DEMO 
@@ -39,6 +39,8 @@ To complete it, we need to:
 [Burndown](https://docs.google.com/spreadsheets/d/1Z8D8Az8ApFO4yhvIqMRfwiGxIOcjdjfu0iO7bjYdJQM/edit?usp=sharing)
 ## TEST CASES
 [Test cases](https://docs.google.com/spreadsheets/d/1xDszmDh5BVQo3Uo7OLdAqMl-NjDq1_X-BuuiXmN7kH0/edit#gid=669348045)
+## CALENDAR
+[Calendar](https://drive.google.com/open?id=13a0y1pVmKds1jhgzD-j9L-7vW1tyD-1H)
 ## COMMUNICATIONS
 In-class Meetings, Slack
 ## TOOLS
