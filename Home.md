@@ -14,7 +14,7 @@ Base on different types of recruitment websites created over the years, more and
 ## TECH PAPER
 [Tech Paper](https://docs.google.com/document/d/1KftruUU0P60pk_xLiFmE7hlDul6WApQXRIB2rCDxZjs/edit)
 ## USER MANUAL
-[User Manual](https://drive.google.com/open?id=1Ojv7A-D7K9iUgqqVxEGFoQ3BIgQ75Hnu)
+[User Manual](https://drive.google.com/file/d/1mUuleU4gUalDcPJ4biClOtIVHoivFjXY/view?usp=sharing)
 ## APP DEMO 
 [Video](https://www.youtube.com/watch?v=QQNWBmkWcIE)
 ## SPRINT 
